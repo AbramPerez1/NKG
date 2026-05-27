@@ -1,0 +1,301 @@
+:root {
+  --bg: #f5f1ea;
+  --surface: #ffffff;
+  --text: #1f1f1f;
+  --muted: #6b7280;
+  --accent: #8b5e3c;
+  --accent-dark: #6e472b;
+  --border: #ddd6cf;
+  --shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Work Sans", sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+h1,
+h2,
+.navbar-brand {
+  font-family: "Abril Fatface", serif;
+  letter-spacing: 0.5px;
+}
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 2000;
+  background-color: rgba(255, 255, 255, 0.95);
+  border-bottom: 1px solid var(--border);
+  backdrop-filter: blur(10px);
+}
+
+.navbar {
+  padding: 0.75rem 0;
+}
+
+.navbar,
+.navbar-collapse {
+  overflow: visible;
+}
+
+.navbar-brand {
+  color: var(--accent-dark);
+  font-size: 1.35rem;
+}
+
+.navbar-brand:hover {
+  color: var(--accent);
+}
+
+.nav-link {
+  color: var(--text);
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.nav-link:hover,
+.nav-link:focus,
+.nav-link.dropdown-toggle.show {
+  color: var(--accent);
+}
+
+.navbar-toggler {
+  border: 1px solid var(--border);
+  padding: 0.45rem 0.65rem;
+}
+
+.navbar-toggler:focus {
+  box-shadow: 0 0 0 0.2rem rgba(139, 94, 60, 0.2);
+}
+
+.dropdown-menu {
+  z-index: 3000;
+  min-width: 14rem;
+  border-radius: 0.75rem;
+  border: 1px solid var(--border);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.08);
+  padding: 0.5rem;
+}
+
+.dropdown-item {
+  border-radius: 0.5rem;
+  padding: 0.6rem 0.9rem;
+  color: var(--text);
+}
+
+.dropdown-item:hover,
+.dropdown-item:focus {
+  background-color: #efe5db;
+  color: var(--accent-dark);
+}
+
+#hero {
+  margin-bottom: 3rem;
+}
+
+#hero .carousel {
+  overflow: hidden;
+}
+
+#hero .carousel-inner {
+  border-radius: 0 0 1.25rem 1.25rem;
+}
+
+#hero .carousel-item img {
+  width: 100%;
+  display: block;
+  object-fit: cover;
+  max-height: 540px;
+}
+
+.profile-barber {
+  padding: 1rem 0 4rem;
+}
+
+.profile-card,
+.bio-card {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 1.25rem;
+  box-shadow: var(--shadow);
+}
+
+.profile-image {
+  width: 100%;
+  max-width: 320px;
+  border-radius: 1rem;
+  display: block;
+  margin: 0 auto;
+  object-fit: cover;
+}
+
+.profile-image:hover
+.profile-image:focus{
+color: #6b7280;
+}
+.barber-tag {
+  display: inline-block;
+  background-color: #d0cecc;
+  color: black;
+  padding: 0.35rem 0.8rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-right: 0.35rem;
+  
+}
+
+.barber-name {
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  color: var(--accent-dark);
+}
+
+.section-title {
+  color: var(--accent-dark);
+  font-size: clamp(1.6rem, 3vw, 2.4rem);
+}
+
+.book-btn,
+.book-btn2 {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  text-decoration: none;
+  border-radius: 999px;
+  padding: 0.85rem 1.25rem;
+  font-weight: 600;
+  transition: all 0.2s ease;
+  margin-right: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.book-btn {
+  background-color: var(--accent);
+  color: #fff;
+  border: 1px solid var(--accent);
+}
+
+.book-btn:hover,
+.book-btn:focus {
+  background-color: var(--accent-dark);
+  border-color: var(--accent-dark);
+  color: #fff;
+}
+
+.book-btn2 {
+  background-color: transparent;
+  color: var(--accent-dark);
+  border: 1px solid var(--accent-dark);
+}
+
+.book-btn2:hover,
+.book-btn2:focus {
+  background-color: var(--accent-dark);
+  color: #fff;
+}
+
+.bio-card p {
+  color: #333;
+  margin-bottom: 1rem;
+}
+
+.bio-card p:last-child {
+  margin-bottom: 0;
+}
+
+.text-muted {
+  color: var(--muted) !important;
+}
+
+p > .bold {
+  font: bold;
+}
+
+.personal-interest-title {
+  font-weight: bold;
+}
+
+.image-slider {
+  width: 300px;
+  height: 300px;
+  margin: 0 auto;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.image-slider .carousel-inner,
+.image-slider .carousel-item,
+.image-slider img {
+  width: 100%;
+  height: 100%;
+}
+
+.image-slider img {
+  object-fit: cover;
+}
+
+@media (max-width: 991.98px) {
+  .navbar-collapse {
+    padding-top: 1rem;
+  }
+
+  .navbar-nav {
+    gap: 0.5rem;
+  }
+
+  .dropdown-menu {
+    border: none;
+    box-shadow: none;
+    padding: 0.25rem 0 0.5rem;
+    background: transparent;
+  }
+
+  .dropdown-item {
+    padding-left: 1rem;
+  }
+
+  .book-btn,
+  .book-btn2 {
+    width: 100%;
+    margin-right: 0;
+  }
+
+  #hero .carousel-item img {
+    max-height: 360px;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .profile-barber {
+    padding-top: 0;
+  }
+
+  .profile-card,
+  .bio-card {
+    border-radius: 1rem;
+  }
+
+  #hero .carousel-inner {
+    border-radius: 0;
+  }
+
+  #hero .carousel-item img {
+    max-height: 260px;
+  }
+
+  .barber-name {
+    font-size: 2rem;
+  }
+
+  .section-title {
+    font-size: 1.5rem;
+  }
+}

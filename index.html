@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="NKG is a modern neighborhood barbershop with a hero carousel and six featured barber profile cards.">
+  <title>NKG Barbershop</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Work+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="/css/index.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <nav class="navbar navbar-expand-lg">
+      <div class="container">
+        <a class="navbar-brand fw-bold text-uppercase" href="#top">NKG Barbershop</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="nav">
+          <ul class="navbar-nav ms-auto gap-lg-2 me-lg-3">
+            <li class="nav-item"><a class="nav-link" href="#team">Barbers</a></li>
+            <li class="nav-item"><a class="nav-link" href="#team">Booking</a></li>
+            <li class="nav-item"><a class="nav-link" href="/aboutus.html">About Us</a></li>
+
+          </ul>
+          <button class="btn btn-sm btn-outline-secondary rounded-pill" data-theme-toggle type="button">Theme</button>
+        </div>
+      </div>
+    </nav>
+  </header>
+  <header class="hero-banner">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="eyebrow">Premium Barbershop Experience</p>
+      <h1>Welcome</h1>
+      <p class="subtitle">Browse our barbers, explore services, and book your next appointment online.</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="top">
+      <div class="container">
+        <div class="row g-4 align-items-center">
+          <div class="col-1">
+            <span class="eyebrow">Classic service. Modern precision.</span>
+            <h1 class="mt-3">Amazing experience for every chair in the house.</h1>
+            <p class="hero-copy mt-3">Discover talented barbers, explore fresh styles, and book your next appointment
+              with confidence.</p>
+            <div class="d-flex flex-wrap gap-3 mt-4">
+              <a class="btn-brand" href="#team">Meet the team</a>
+              <a class="btn-outline-brand"
+                href="https://www.google.com/search?sca_esv=ae1ccc57ab94e558&sxsrf=ANbL-n5ME8wjwhQ3OnVLJlmu1-BEZAhSTg:1779631572877&si=AL3DRZEsmMGCryMMFSHJ3StBhOdZ2-6yYkXd_doETEE1OR-qOV4Kfj63EEZ37z-I8fnneSfZ8cstkMIIPQnh-zynAhTjHVYublY52CMIItG1m-j-L2kBEHk9IUeMKWxfML-JaF6-vxN6&q=NKG+Barbershop+Reviews&sa=X&ved=2ahUKEwi_4e2djNKUAxVSnisGHXrYGlIQ0bkNegQIJxAH&biw=1666&bih=932&dpr=1.8">Reviews</a>
+            </div>
+          </div>
+
+          <div class="opening">
+            <p class="profile-role mb-2">Services</p>
+            <h2 class="slide-title h1 mb-3">Fade work, beard shaping, and hot towel finishes.</h2>
+            <p class="section-copy mb-4">Our barbers are licensed professionals who specialize in classic and modern
+              styles, from fades and tapers to beard trims and straight razor shaves.</p>
+            <p class="section-copy mb-4">Browse featured styles, meet the team, and book your next cut with a barber
+              who fits your look.</p>
+            <div class="metric-grid">
+              <div class="metric"><strong>6</strong><span>Featured barbers</span></div>
+              <div class="metric"><strong>5 days</strong><span>Open weekly</span></div>
+              <div class="metric"><strong>45 min</strong><span>Average cut slot</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel-section-shell" id="team">
+      <div class="container">
+        <div class="results-top">
+          <h2>Barbers</h2>
+          <p id="resultsCount" class="results-count"></p>
+        </div>
+
+        <div id="results"></div>
+      </div>
+    </section>
+
+    <address class="contact-info">
+      <div class="container">
+        <h2>Contact Us</h2>
+        <p>address: 8803 W Greenfield Ave,West Allis, WI 53214</p>
+        <p>Email: <a href="mailto:info@nkgbarbershop.com">info@nkgbarbershop.com</a></p>
+        <p>Phone: <a href="tel:+14148104237"> 414-810-4237</a></p>
+        <p>OPENING HOURS</p>
+        <p>Tue - Fri: 10am - 6pm</p>
+        <p>Saturday: 9am - 3pm</p>
+        <p>Sunday: Closed</p>
+        <p>Monday: Closed</p>
+        <p>Map: <a
+            href="https://www.google.com/maps/dir/?api=1&destination=8803+W+Greenfield+Ave%2C+West+Allis%2C+WI+53214"
+            target="_blank">View on Google Maps</a></p>
+      </div>
+    </address>
+  </main>
+
+  <footer class="site-footer text-center py-4">
+    <p class="mb-0">&copy; 2024 NKG Barbershop. All rights reserved.</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="/js/index.js"></script>
+</body>
+
+</html>
